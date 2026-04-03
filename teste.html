@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Site</title>
+
+  <style>
+    /* ← CSS fica aqui dentro da tag <style> */
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    .bg {
+      position: fixed;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+      z-index: -1;
+    }
+
+    .bg-active { opacity: 1; }
+
+    button {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ← HTML fica aqui, no <body> -->
+  <div class="bg bg-active" id="bg1"></div>
+  <div class="bg" id="bg2"></div>
+
+  <button id="next">Próximo fundo</button>
+
+  <script>
+    // ← JavaScript fica aqui dentro da tag <script>
+
+    const images = [
+      'images/fundo1.jpg',
+      'images/fundo2.jpg',
+      'images/fundo3.jpg',
+    ];
+
+    let current = 0;
+    const bg1 = document.getElementById('bg1');
+    const bg2 = document.getElementById('bg2');
+    let active = bg1, inactive = bg2;
+
+    // Pré-carrega tudo
+    images.forEach(src => { new Image().src = src; });
+
+    // Coloca o primeiro fundo
+    active.style.backgroundImage = `url(${images[0]})`;
+
+    document.getElementById('next').addEventListener('click', () => {
+      current = (current + 1) % images.length;
+      inactive.style.backgroundImage = `url(${images[current]})`;
+      inactive.classList.add('bg-active');
+      active.classList.remove('bg-active');
+      [active, inactive] = [inactive, active];
+    });
+  </script>
+
+</body>
+</html>

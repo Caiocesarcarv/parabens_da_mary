@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link rel="icon" href="images/logospotify.png" type="image/png">
+  <title>Mary's Day🥳</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="overlay">
+        <button id="entrar"></button>
+    </div>
+  <!-- 🎨 Backgrounds -->
+  <div class="bg bg-active" id="bg1"></div>
+  <video id="bg-video" muted loop playsinline></video>
+  <div class="bg" id="bg2"></div>
+
+  <!-- 🎧 Conteúdo principal -->
+  <div class="content">
+
+    <!-- 🖼️ Capa -->
+    <img src="images/capa1.png" id="capa">
+
+    <!-- 🎚️ Barra de progresso -->
+    <input type="range" id="progress" value="0">
+
+    <!-- ⏱️ Tempo -->
+    <div class="tempo">
+      <span id="current">0:00</span>
+      <span id="duration">0:00</span>
+    </div>
+
+    <!-- 🎮 Controles -->
+    <div class="menu_plays">
+      <button id="back"></button>
+      <button id="pause"></button>
+      <button id="next"></button>
+    </div>
+
+    <!-- 💬 Texto -->
+
+    <div class="texto">
+        <h3>Com carinho ;)</h3>
+    <p>
+        Mary, essa foi a forma que eu encontrei de deixar um pouquinho de mim marcado em você, e espero de verdade que tenha gostado :)
+        <br><br>
+        Mesmo com pouco tempo que nos conhecemos, já dá pra perceber que você é uma pessoa incrível, cheia de energia e felicidade que contagia. Obrigado por compartilhar um pouco dessa alegria comigo.
+        <br><br>
+        Espero que essa simples lembrança te arranque boas risadas antes de dormir, porque meu objetivo é sempre ver esse teu sorriso lindo.
+        <br><br>
+        Feliz aniversário! Aproveita muito o seu dia e continue sendo essa pessoa radiante de sempre. Que Deus guie os seus passos e caminhe com você em todos os momentos.
+        <br><br>
+        Beijos, coelhinha 🐰💖
+    </p>
+    </div>
+
+    <div class="carousel">
+        <div class="carousel-track" id="track">
+            <img src="images/carrossel1.png">
+            <img src="images/carrossel2.png">
+            <img src="images/carrossel3.png">
+            <img src="images/carrossel4.png">
+        </div>
+    </div>
+
+    <!-- 📜 Scroll (simulação) -->
+    <div style="height: 100px;"></div>
+
+  </div>
+  
+
+  <!-- 📜 Script SEMPRE fora da content -->
+  <script src="script.js"></script>
+
+</body>
+</html>
